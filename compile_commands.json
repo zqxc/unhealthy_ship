@@ -1,0 +1,32 @@
+[
+{
+  "directory": "/home/anon/programming/qwe",
+  "command": "/usr/bin/cc  -isystem /usr/include/SDL2 -O3 -DNDEBUG -std=gnu11 -o CMakeFiles/Asteroids.dir/main.c.o -c /home/anon/programming/qwe/main.c",
+  "file": "/home/anon/programming/qwe/main.c"
+},
+{
+  "directory": "/home/anon/programming/qwe",
+  "command": "/usr/bin/cc  -isystem /usr/include/SDL2 -O3 -DNDEBUG -std=gnu11 -o CMakeFiles/Asteroids.dir/game.c.o -c /home/anon/programming/qwe/game.c",
+  "file": "/home/anon/programming/qwe/game.c"
+},
+{
+  "directory": "/home/anon/programming/qwe",
+  "command": "/usr/bin/cc  -isystem /usr/include/SDL2 -O3 -DNDEBUG -std=gnu11 -o CMakeFiles/Asteroids.dir/ship.c.o -c /home/anon/programming/qwe/ship.c",
+  "file": "/home/anon/programming/qwe/ship.c"
+},
+{
+  "directory": "/home/anon/programming/qwe",
+  "command": "/usr/bin/cc  -isystem /usr/include/SDL2 -O3 -DNDEBUG -std=gnu11 -o CMakeFiles/Asteroids.dir/vector.c.o -c /home/anon/programming/qwe/vector.c",
+  "file": "/home/anon/programming/qwe/vector.c"
+},
+{
+  "directory": "/home/anon/programming/qwe",
+  "command": "/usr/bin/cc  -isystem /usr/include/SDL2 -O3 -DNDEBUG -std=gnu11 -o CMakeFiles/Asteroids.dir/asteroid.c.o -c /home/anon/programming/qwe/asteroid.c",
+  "file": "/home/anon/programming/qwe/asteroid.c"
+},
+{
+  "directory": "/home/anon/programming/qwe",
+  "command": "/usr/bin/cc  -isystem /usr/include/SDL2 -O3 -DNDEBUG -std=gnu11 -o CMakeFiles/Asteroids.dir/bullet.c.o -c /home/anon/programming/qwe/bullet.c",
+  "file": "/home/anon/programming/qwe/bullet.c"
+}
+]
